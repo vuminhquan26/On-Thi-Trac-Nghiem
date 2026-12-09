@@ -63,11 +63,7 @@ Phần mềm được phát triển dựa trên các công nghệ web hiện đ�
 
 ### 1. Hướng dẫn sử dụng phần mềm
 
-<video src="./assets/videos/HDSD.mp4" controls width="100%"></video>
-
 ### 2. Hướng dẫn tính năng CatPDF
-
-<video src="./assets/videos/CatPDF.mp4" controls width="100%"></video>
 
 ---
 
