@@ -11,7 +11,7 @@
 **Phiên bản hiện tại:** v1.0.0 (Dành cho Windows)
 
 1. Tải file cài đặt mới nhất: 
-   👉 **[Tải xuống On Thi Trac Nghiem Setup 1.0.0.exe](#thay-bang-link-google-drive-cua-ban)**
+   👉 **[Tải xuống On Thi Trac Nghiem Setup 1.0.0.exe](https://github.com/vuminhquan26/On-Thi-Trac-Nghiem/releases/download/v1.0.0/On.Thi.Trac.Nghiem.Setup.1.0.0.exe)**
 2. Nhấn đúp chuột vào file `.exe` vừa tải về.
 3. Phần mềm sẽ tự động cài đặt và tạo biểu tượng (Shortcut) trên Desktop. Mở lên và sử dụng ngay mà không cần cấu hình phức tạp.
 
@@ -58,6 +58,19 @@ Phần mềm được phát triển dựa trên các công nghệ web hiện đ�
 * **Đóng gói Desktop:** Electron & electron-builder.
 
 ---
+
+## 🎬 Video hướng dẫn & Demo
+
+### 1. Hướng dẫn sử dụng phần mềm
+
+<video src="./assets/videos/HDSD.mp4" controls width="100%"></video>
+
+### 2. Hướng dẫn tính năng CatPDF
+
+<video src="./assets/videos/CatPDF.mp4" controls width="100%"></video>
+
+---
+
 
 ## 💻 Dành cho Nhà phát triển (Môi trường Dev)
 
