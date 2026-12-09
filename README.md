@@ -63,11 +63,11 @@ Phần mềm được phát triển dựa trên các công nghệ web hiện đ�
 
 ## 🎬 Video hướng dẫn & Demo
 
-### 1. Hướng dẫn sử dụng phần mềm (Personal Quiz App)
+### 1. Hướng dẫn sử dụng tính năng CatPDF
 
 [![Hướng dẫn sử dụng Personal Quiz App](https://img.youtube.com/vi/Kj4ZcLJS--4/maxresdefault.jpg)](https://youtu.be/Kj4ZcLJS--4)
 
-### 2. Hướng dẫn sử dụng tính năng CatPDF
+### 2. Hướng dẫn sử dụng phần mềm (Personal Quiz App)
 
 [![Hướng dẫn tính năng CatPDF](https://img.youtube.com/vi/TGQEaa2GGm8/maxresdefault.jpg)](https://youtu.be/TGQEaa2GGm8)
 
